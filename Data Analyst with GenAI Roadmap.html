@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Data Analyst with GenAI Roadmap</title>
+<meta name="claude:search" content="A visual, roadmap.sh-style learning path for becoming a Data Analyst with Generative AI skills. A two-phase plan (job-ready core by Week 16–21, then GenAI specialization to Week 42): a week-0 intro plus nine steps with two revision checkpoints and five company-style capstone projects with a deliverables checklist: Excel, Statistics, SQL and data warehousing, Power BI, Python, GenAI foundations, AI in BI, GenAI pipelines, portfolio projects, and career prep. Every step includes two practice projects on real public datasets and free learning resources. Also called a data analytics learning roadmap or study plan.">
+<style>
+:root{--bg:#fafaf7;--card:#fff;--text:#1d1d1b;--muted:#6b6b66;--line:#c9c9c2;--must:#fff3b8;--mustb:#e2c64a;--nice:transparent;--niceb:#9a9a94;
+--p1:#2f6fdb;--p2:#0f8f7a;--p3:#7b4fd6;--p4:#d9631e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17171a;--card:#222226;--text:#eeeeea;--muted:#a3a39d;--line:#47474d;--must:#4a4220;--mustb:#b39a2e;--niceb:#6d6d74;--p1:#6e9cf2;--p2:#4cc4ad;--p3:#a98af0;--p4:#f0925a}}
+:root[data-theme="dark"]{--bg:#17171a;--card:#222226;--text:#eeeeea;--muted:#a3a39d;--line:#47474d;--must:#4a4220;--mustb:#b39a2e;--niceb:#6d6d74;--p1:#6e9cf2;--p2:#4cc4ad;--p3:#a98af0;--p4:#f0925a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.45}
+main{max-width:760px;margin:0 auto;padding:28px 16px 56px}
+h1{font-size:clamp(1.5rem,5vw,2.1rem);margin:0 0 6px;text-align:center}
+.sub{text-align:center;color:var(--muted);margin:0 0 18px}
+.legend{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:26px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.chip{display:inline-block;padding:3px 9px;margin:3px 4px 3px 0;border-radius:6px;font-size:.82rem;background:var(--must);border:1px solid var(--mustb)}
+.chip.nice{background:var(--nice);border:1px dashed var(--niceb);color:var(--muted)}
+.flow{position:relative;padding-left:34px}
+.flow::before{content:"";position:absolute;left:11px;top:0;bottom:0;border-left:2px dashed var(--line)}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:10px;padding:14px 16px;margin-bottom:18px}
+.step::before{content:attr(data-n);position:absolute;left:-34px;top:12px;width:24px;height:24px;border-radius:50%;background:var(--c);color:#fff;font-size:.8rem;font-weight:700;display:grid;place-items:center}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.top h2{font-size:1.1rem;margin:0}
+.wk{font-size:.78rem;font-weight:700;color:var(--c);border:1px solid var(--c);border-radius:99px;padding:1px 9px}
+.grp{margin-top:9px}
+.grp b{display:block;font-size:.76rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.proj{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin-top:6px;font-size:.88rem}
+.end{text-align:center;font-weight:700;border:2px solid var(--p4);color:var(--p4);border-radius:10px;padding:12px;margin:6px 0 24px}
+.opt{border-top:1px solid var(--line);padding-top:16px}
+.opt h3{margin:0 0 4px;font-size:1rem}
+.opt p{margin:0 0 8px;color:var(--muted);font-size:.88rem}
+.res{margin-top:9px;font-size:.85rem;color:var(--muted)}
+.tips{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:24px;font-size:.9rem}
+.tips b{display:block;margin-bottom:4px}
+.tips ul{margin:0;padding-left:18px}
+.caps{margin:8px 0 28px}
+.caps h2{font-size:1.25rem;margin:0 0 4px}
+.caps>p{color:var(--muted);font-size:.9rem;margin:0 0 14px}
+.cap::before{display:none}
+.proj b{color:var(--c)}
+.ph{margin:4px 0 18px;padding:10px 14px;border:2px solid var(--c);border-radius:10px;background:var(--card)}
+.ph b{display:block;color:var(--c)}
+.ph span{font-size:.85rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<h1>Data Analyst with GenAI Roadmap</h1>
+<p class="sub">Phase 1: Job-ready by Week 16–21 · Phase 2: GenAI till Week 42 (roz 2–3 ghante) · Excel → SQL → Power BI → Python → GenAI pipelines → Portfolio</p>
+<div class="legend"><span><i class="chip">Must learn</i></span><span><i class="chip nice">Good to have</i></span><span>Top se neeche follow karo</span><span>🛠 Practice project</span></div>
+<section class="tips"><b>Roz ka routine (2–3 ghante)</b><ul><li>1 ghanta seekho + 1–2 ghante khud practice karo</li><li>Roz 2–3 SQL problems poore roadmap ke dauran</li><li>Ek domain chuno (E-commerce / Banking / HR / Marketing) aur projects usi ke around banao</li><li>Har project ka 2-minute explanation record karo</li><li>Har hafte GitHub pe ek update daalo</li><li>Week 16 ke baad job applications shuru karo, GenAI seekhte hue bhi</li></ul></section>
+<div class="flow" id="flow"></div>
+<section class="caps"><h2>Final 5 Company-Style Capstone Projects</h2><p>Yeh projects American Express, Accenture, EXL jaisi companies ke kaam ke type par based hain. Real company data public nahi hota, isliye public ya synthetic datasets use honge. Resume mein “American Express-style” ya “inspired by” likho, aisa mat dikhao ki company ke liye kiya hai. Har project mein saare 9 areas (Excel se Git tak) use hote hain. Har project lagbhag 1.5 hafte ka hai, 1 se 5 tak order mein banao. Sirf dashboard banana complete project nahi hota: har project ke saath neeche diya deliverables checklist bhi poora karo.</p><div id="caps"></div></section>
+<div class="end">Job-ready Data Analyst + GenAI skills</div>
+<section class="opt">
+<h3>Baad mein (Optional)</h3>
+<p>Job milne ke baad ya extra time ho toh.</p>
+<span class="chip nice">R (dplyr, ggplot2)</span><span class="chip nice">ML Basics with Scikit-learn: Decision Trees, Logistic Regression, K-Means, KNN, Naive Bayes</span><span class="chip nice">Forecasting: ARIMA, Prophet</span><span class="chip nice">Churn Prediction, Customer Segmentation</span><span class="chip nice">Model Evaluation</span><span class="chip nice">Hadoop / Spark</span><span class="chip nice">Deep Learning (TensorFlow, PyTorch)</span><span class="chip nice">Kaggle Competitions</span><span class="chip nice">Cloud: BigQuery, Snowflake</span>
+</section>
+</main>
+<script>
+const S=[
+["PH","p2","Phase 1: Job-Ready Core Track (Weeks 0–21)","Excel, Statistics, SQL, Power BI aur Python basics. Week 16 (Checkpoint 1) se Data Analyst / MIS / BI Analyst roles ke liye apply karna shuru karo."],
+["p1","Data Analytics Basics","Week 0 (2–3 days)",[
+["Types of Analytics","Descriptive, Diagnostic, Predictive, Prescriptive"],
+["Analytics Lifecycle","Collection → Cleaning → Exploration → Visualization → Insights → Decision"],
+["Job Roles","Data Analyst vs BI Analyst vs MIS Executive vs Data Scientist vs Data Engineer"],
+["Setup","Jupyter / Google Colab, VS Code, Git, GitHub account"],
+["Domain Choose Karo","E-commerce, Banking / Finance, HR, Marketing, Healthcare: ek chuno aur projects usi ke around banao"],
+["R","Alex The Analyst (Data Analyst roadmap), freeCodeCamp, roadmap.sh"],
+["P","Job-role Research: Naukri / LinkedIn se 20 Data Analyst JDs collect karo aur Excel mein skills ki frequency table banao (kaunsa tool kitni baar aaya)."],
+["P","Analytics Types Mapping: Swiggy / Zomato / Flipkart jaisi ek company chuno aur Descriptive se Prescriptive tak 2-2 business questions likho."]]],
+["p1","Excel & Spreadsheets","Weeks 1–2",[
+["Data Cleaning","Text-to-Columns, Remove Duplicates, Flash Fill, Data Validation, Conditional Formatting, Messy-data cleaning checklist"],
+["Lookups","VLOOKUP, XLOOKUP, INDEX + MATCH"],
+["Logic","IF / IFS, SUMIFS, COUNTIFS, AVERAGEIFS, IFERROR"],
+["Text & Date","LEFT, MID, TRIM, SUBSTITUTE, DATEDIF, EOMONTH, NETWORKDAYS"],
+["BI Features","Pivot Tables, Slicers, Pivot Charts, Power Query, Power Pivot, Advanced Power Query: Merge / Append / Parameters"],
+["Modern Excel","Excel Tables, Dynamic Arrays: FILTER / UNIQUE / SORT / LET, Named Ranges, Dashboard design"],
+["~","Goal Seek, Scenario Manager, OFFSET, INDIRECT, VBA / Macros, Office Scripts, Google Sheets, Looker Studio"],
+["R","Leila Gharani, ExcelIsFun, Chandoo, Alex The Analyst"],
+["P","Superstore Sales Dashboard: Kaggle ka Superstore dataset clean karo (duplicates, dates) aur Pivot + Slicers se region-wise sales, profit aur top products ka dashboard banao."],
+["P","HR / MIS Report: IBM HR Analytics (Kaggle) data pe XLOOKUP, SUMIFS aur DATEDIF se headcount, attrition aur tenure report banao. Power Query se monthly files merge karo."]]],
+["p1","Statistics & Business Acumen","Weeks 3–5",[
+["Data Basics","Nominal / Ordinal / Interval / Ratio data, Sampling methods, Bias, Outliers"],
+["Descriptive","Mean, Median, Mode, Variance, SD, IQR, Skewness, Kurtosis"],
+["Probability","Bayes' Theorem, Normal, Binomial, Poisson, Z-Score, CLT"],
+["Hypothesis Testing","p-value, Type I/II Errors, Confidence Interval (kaise interpret karein), T-Test, Chi-Square, ANOVA"],
+["Regression","Pearson vs Spearman, Correlation vs Causation, Linear Regression, R², Residuals"],
+["A/B Testing","Sample Size, MDE, Control vs Treatment, Peeking Problem"],
+["Business KPIs","CAC, LTV, Churn, Retention, MoM/YoY, Cohort, Funnel, RFM"],
+["Business Thinking","KPI trees, Metric definitions, Root-cause analysis, Asking the right business questions"],
+["Requirement Gathering","Business problem samajhna, Stakeholder interview questions, KPI definition, Success metrics, Requirement document (BRD)"],
+["~","Time-series basics: Trend / Seasonality / Moving Average, Normalization, Standardization"],
+["R","StatQuest with Josh Starmer, Khan Academy Statistics, Krish Naik, 365 Data Science"],
+["P","A/B Test Analysis: Cookie Cats (Kaggle) dataset pe T-test / Chi-Square karo, p-value nikalo aur business recommendation likho."],
+["P","RFM + Cohort Analysis: UCI Online Retail dataset se Revenue, Retention cohort aur RFM segments nikalo."]]],
+["p2","SQL & Databases","Weeks 6–9",[
+["Setup","PostgreSQL or MySQL, DBeaver / pgAdmin, Practice DBs: Northwind / AdventureWorks"],
+["Daily Habit","Roz 2-3 SQL problems: LeetCode, HackerRank, DataLemur, StrataScratch"],
+["Fundamentals","Keys, Constraints, Normalization (1NF–3NF), ACID, DDL / DML"],
+["Querying","SELECT, WHERE, LIKE, ORDER BY, GROUP BY, HAVING"],
+["Joins","INNER, LEFT, RIGHT, FULL, SELF, UNION, INTERSECT, EXCEPT"],
+["Logic & Functions","CASE WHEN, COALESCE, NULLIF, CAST, Date and String functions"],
+["Advanced","Subqueries, CTEs, Recursive CTEs, EXISTS"],
+["Window Functions (Interview core)","ROW_NUMBER, RANK, DENSE_RANK, NTILE, LAG, LEAD, Running Totals, ROWS BETWEEN"],
+["Data Warehousing Concepts","OLTP vs OLAP, ETL vs ELT, Data Warehouse vs Data Lake, Fact / Dimension tables, Data Quality checks"],
+["Data Quality & Dedup","Duplicate handling with ROW_NUMBER, NULL handling, Validation queries, Reconciliation checks"],
+["Query Optimization","EXPLAIN / EXPLAIN ANALYZE, Execution plans, Indexes, Filter early, Avoid SELECT *"],
+["~","Views, Stored Procedures, Triggers, dbt basics, NoSQL (MongoDB)"],
+["R","Alex The Analyst, Ankit Bansal, techTFQ, freeCodeCamp"],
+["P","Olist E-commerce Analysis: Brazilian E-Commerce dataset PostgreSQL mein load karo aur 25 queries likho (monthly revenue, delivery delays, repeat customers) using Joins, CTEs aur Window functions."],
+["P","Telco Churn SQL Case Study: churn rate by contract / tenure, cohort retention aur LAG / LEAD se month-over-month trend nikalo."]]],
+["p2","Power BI","Weeks 10–15",[
+["Power Query (ETL)","Import SQL / Excel / CSV / Web / API, Merge, Append, Unpivot, M basics, M functions, Parameters, Custom functions"],
+["Data Modeling","Star Schema, Fact vs Dimension, Cardinality, Cross-filter, Calendar Table, Active vs Inactive relationships (USERELATIONSHIP), Relationship troubleshooting"],
+["DAX","Measures vs Columns, Row vs Filter Context, CALCULATE, FILTER, ALL, SUMX, Variables (VAR), Time Intelligence, DAX optimization"],
+["Dashboard Requirements","Stakeholder se dashboard requirements lena, Wireframe pehle, Audience-based design, Feedback loop"],
+["Visuals & Storytelling","Bar, Line, Combo, Scatter, Waterfall, Funnel, KPI Cards, Matrix"],
+["Interactivity & Service","Slicers, Drill-through, Bookmarks, Workspaces, Scheduled Refresh, RLS"],
+["Performance & Best Practices","Import vs DirectQuery, Query Folding, DAX Studio, Performance Analyzer, Dashboard design principles"],
+["~","Tableau Public basics, Paginated Reports, Deployment Pipelines, PL-300 certification prep"],
+["R","Guy in a Cube, Alex The Analyst, SQLBI (DAX), Pragmatic Works, Microsoft Learn (free modules)"],
+["P","Sales Executive Dashboard: AdventureWorks ya Superstore pe Star Schema, Calendar table, DAX (YoY, YTD, Profit Margin), Drill-through aur RLS (manager ko sirf apna region)."],
+["P","Customer Churn Dashboard: Telco data pe KPI cards, Decomposition Tree, Bookmarks aur Power BI Service pe publish (agar access ho)."]]],
+["p4","Checkpoint 1: Revise + Start Applying","Week 16",[
+["Revise","Re-solve 20 SQL problems, Ek dashboard zero se dobara banao bina tutorial, Cheat-sheets: Excel / SQL / DAX"],
+["Apply Karna Shuru Karo","ATS-friendly resume update, LinkedIn aur GitHub profile, Roz 5-10 applications: Data Analyst / MIS / BI Analyst roles"],
+["Mock Interview","SQL round, Excel round, Power BI case study, Project explain karna"],
+["Milestone","Ab tum entry-level Data Analyst roles ke liye ready ho. Job search chalta rahe aur Python + GenAI saath mein seekho."]]],
+["p2","Python for Data Analysis","Weeks 17–21",[
+["Core Python","Data types, Lists, Dicts, Comprehensions, Loops, Functions, File handling, try/except, venv"],
+["NumPy","ndarray, Indexing, Broadcasting, Vectorization"],
+["Pandas","read_csv, loc / iloc, Missing data, groupby, merge, pivot_table, datetime"],
+["EDA & Visualization","Matplotlib, Seaborn, IQR outliers, Z-score outliers"],
+["APIs & DBs","requests, API pagination, sqlite3, SQLAlchemy, python-dotenv"],
+["Data Collection & Automation","Web Scraping with BeautifulSoup / Selenium, Excel report automation with openpyxl / xlsxwriter"],
+["~","Plotly, Regex, Data validation with pandera / Great Expectations, OOP basics (optional)"],
+["R","CodeWithHarry, Corey Schafer, Keith Galli (Pandas), Kaggle Learn, freeCodeCamp"],
+["P","Airbnb / Zomato EDA Notebook: cleaning, IQR outliers, Seaborn charts aur 10 business insights ek Jupyter notebook mein."],
+["P","Automated Report Pipeline: Open-Meteo weather API se data fetch karo, Pandas se clean karo, SQLite mein store karo aur openpyxl se Excel report auto-generate karo."]]],
+["PH","p3","Phase 2: GenAI Specialization Track (Weeks 22–42)","Job applications ke saath chalta hai: LLM APIs, RAG, Text-to-SQL, AI-powered analytics projects aur 5 capstones."],
+["p3","GenAI Foundations & Prompt Engineering","Weeks 22–23",[
+["LLM Basics","Tokens, Context Window, Temperature, Hallucinations, Gemini / GPT / Claude / Llama"],
+["Prompting","Zero / Few-shot, Chain-of-Thought, System prompts, Schema-grounded prompting"],
+["Analyst Co-Pilot","SQL writing, Pandas debugging, DAX / Regex, Mock datasets, Data dictionaries"],
+["Privacy, Ethics & Governance","PII masking, Enterprise vs Public AI, Prompt Injection, Human-in-the-loop, AI bias, GDPR / DPDP Act basics"],
+["~","Ollama (run local LLMs), Hugging Face, Google AI Studio"],
+["R","Andrej Karpathy (Intro to LLMs), DeepLearning.AI short courses, Google Prompting guide, Anthropic Prompt Engineering docs"],
+["P","Analyst Prompt Library: 20 tested prompts (SQL, Pandas debug, DAX, Regex) schema-grounded format mein, har ek ka before / after output GitHub pe markdown mein."],
+["P","Hallucination and PII Test: fake customer data mein PII mask karo, LLM se 10 sawal pucho aur galat answers note karke 1-page findings report likho."]]],
+["p3","AI in Power BI & Cloud Analytics","Weeks 24–25",[
+["Power BI AI","Copilot, Smart Narrative, Key Influencers, Decomposition Tree, Anomaly Detection, Q&A"],
+["Excel & Cloud AI","Excel Copilot, Python in Excel, Claude / ChatGPT Data Analysis"],
+["Cloud Basics","BigQuery Sandbox (free), Cloud storage concepts, AWS / Azure / GCP overview"],
+["~","BigQuery Gemini, Snowflake Cortex, Julius AI"],
+["R","Guy in a Cube, Microsoft Learn (Copilot modules), BigQuery docs"],
+["P","AI-Enhanced Power BI Report: Telco ya Superstore dashboard mein Key Influencers, Decomposition Tree, Smart Narrative aur Anomaly Detection add karo aur 5 insights likho."],
+["P","AI Tools Comparison: Same dataset pe jo tools free / trial mein mile (Excel Copilot, BigQuery Gemini sandbox, Claude / ChatGPT Data Analysis) unse same 5 sawal solve karo aur accuracy vs time table banao."]]],
+["p3","Automated GenAI Pipelines","Weeks 26–33",[
+["LLM APIs","Gemini API, OpenAI, Anthropic, Retry (tenacity), asyncio batching"],
+["Structured Outputs","JSON mode, Function calling, Pydantic schemas → Pandas → SQL / Power BI"],
+["Unstructured Data","Sentiment, Topic classification, NER, Ticket summarization"],
+["Embeddings","Cosine similarity, Semantic search, K-Means / HDBSCAN clustering"],
+["RAG","Chunking, ChromaDB / FAISS, Retrievers, Re-ranking, SOP Q&A bot"],
+["Text-to-SQL","Schema prompting, Read-only guardrails, Self-correction loop"],
+["Evaluation & Monitoring","Golden test sets, Accuracy checks on LLM output, Token / cost tracking, Logging, Caching"],
+["~","LangChain / LlamaIndex, Streamlit / Gradio, Cron, GitHub Actions, Airflow, AI Agents basics"],
+["R","Krish Naik, CampusX, freeCodeCamp, DeepLearning.AI short courses, Pydantic / ChromaDB / Streamlit official docs"],
+["P","Support Ticket Classifier (mini): 500 tickets ko LLM API + Pydantic JSON se classify karo (category, sentiment, root cause) with asyncio batching, tenacity retry aur token cost tracking. Output SQL mein store karo."],
+["P","Text-to-SQL Bot: Chinook sample database pe schema + sample values prompt karo, read-only guardrail lagao aur error aane par LLM se query self-correct karwao."]]],
+["p4","Checkpoint 2: GenAI Revision + Portfolio Polish","Week 34",[
+["Revise","Python / Pandas cheat-sheet, Har pipeline ka architecture diagram, Har GenAI project ka cost aur accuracy note"],
+["Update","Resume mein GenAI projects, LinkedIn headline: Data Analyst | SQL | Power BI | GenAI, GitHub READMEs"],
+["Apply","AI-enabled Data Analyst / BI Analyst roles, Referrals aur networking"]]],
+["p4","Git, Portfolio & Interviews","Weeks 35–42",[
+["Git & GitHub","init, commit, branch, merge, .gitignore (.env, big CSVs), README with diagrams"],
+["P","Neeche diye 5 Final Company-Style Capstone Projects banao. Har project mein saare topics use hote hain."],
+
+
+["Interview Prep","Live SQL, DAX scenarios, Case studies, Guesstimates, GenAI ROI, Hallucination handling"],
+["Career & Networking","ATS-friendly resume, LinkedIn, GitHub profile, Portfolio page, Mock interviews, Kaggle, Data communities"],
+["Communication Practice","Har project ka 2-minute explanation video record karo, STAR method se answers, Mock interviews with friends"],
+["Soft Skills","Data storytelling, Stakeholder communication, Documentation"],
+["~","PL-300 (Power BI), Google Data Analytics Certificate, Mentorship"],
+["R","Alex The Analyst (portfolio videos), Luke Barousse, Tina Huang, freeCodeCamp (Git course)"]]]
+];
+const f=document.getElementById("flow");
+let n=0;S.forEach((s)=>{if(s[0]==="PH"){f.insertAdjacentHTML("beforeend",`<div class="ph" style="--c:var(--${s[1]})"><b>${s[2]}</b><span>${s[3]}</span></div>`);return}n++;
+ let h=`<div class="step" data-n="${n}" style="--c:var(--${s[0]})"><div class="top"><h2>${s[1]}</h2><span class="wk">${s[2]}</span></div>`;
+ let pl=0;s[3].forEach(g=>{
+  if(g[0]==="~") h+=`<div class="grp">${g[1].split(", ").map(t=>`<span class="chip nice">${t}</span>`).join("")}</div>`;
+  else if(g[0]==="R") h+=`<div class="res">▶ <b>Free Resources:</b> ${g[1]}</div>`;
+  else if(g[0]==="P"){if(!pl){h+=`<div class="grp"><b>Practice Projects</b></div>`;pl=1}h+=`<div class="proj">🛠 ${g[1]}</div>`}
+  else h+=`<div class="grp"><b>${g[0]}</b>${g[1].split(", ").map(t=>`<span class="chip">${t}</span>`).join("")}</div>`;
+ });
+ f.insertAdjacentHTML("beforeend",h+"</div>");
+});
+const C=[
+["Banking · Amex style","Credit Card Churn & Spend Intelligence","American Express, Citi, HDFC Bank, JPMorgan","Premium cardholders kyun churn karte hain aur kin customers ko retain karna sabse zaroori hai?","BankChurners (Kaggle Credit Card Customers) + UCI Default of Credit Card Clients",[
+["Excel","Data clean karo, Pivot summary, Power Query se files merge, 1-page MIS report"],
+["Stats","Churned vs retained pe T-test / Chi-Square, correlation aur RFM-style spend segments"],
+["SQL","Schema banao, 20 queries: churn by income / card type, LAG se spend trend, cohort retention"],
+["Power BI","Star Schema, DAX (churn rate, utilization, YoY), RLS by region, executive dashboard"],
+["Python","EDA, IQR outliers, feature engineering, SQLAlchemy se SQL mein load"],
+["GenAI","Synthetic complaint text generate karo, phir LLM se sentiment + reason nikalo (schema-grounded prompt, Pydantic JSON, PII masked)"],
+["AI in BI","Key Influencers aur Decomposition Tree se churn drivers dikhao"],
+["Pipelines","Async batch classification (retry + cost tracking) aur Text-to-SQL bot jo plain English mein churn sawal answer kare"],
+["Git","README with architecture diagram, dashboard screenshots, .env gitignore"]],"Built an end-to-end credit card churn analytics project (SQL, Power BI, Python, LLM) on 10K+ customer records to identify key churn drivers."],
+["Consulting · Accenture style","Supply Chain Performance + Enterprise Knowledge Assistant","Accenture, Deloitte, Capgemini, KPMG","Deliveries late kyun ho rahi hain aur client ke ops team ko jaldi answers kaise milein?","DataCo Smart Supply Chain (Kaggle)",[
+["Excel","Late delivery MIS report, XLOOKUP / SUMIFS, Goal Seek se shipping cost scenario"],
+["Stats","Shipping mode vs late delivery pe Chi-Square, regression se delay drivers, A/B-style mode comparison"],
+["SQL","Orders / Shipping / Customer tables, window functions se rolling late-delivery rate, CTEs"],
+["Power BI","Fact + Dimension model, Calendar table, time intelligence DAX, drill-through by market"],
+["Python","Pandas cleaning, delay trend plots, Open-Meteo API se weather data join"],
+["GenAI","Weekly KPI ka executive summary prompt-engineer karo, customer fields PII mask karo"],
+["AI in BI","Smart Narrative aur Anomaly Detection delay trends pe"],
+["Pipelines","RAG bot 5 SOP / policy PDFs pe (ChromaDB, chunking, 10-question golden set) Streamlit mein"],
+["Git","Client-style README (problem, approach, insights, recommendations) + 2-minute walkthrough video"]],"Delivered a supply chain analytics solution with Power BI dashboards and a RAG-based knowledge assistant, inspired by consulting-style client work."],
+["Insurance / BFSI · EXL style","Insurance Claims Fraud + Claim Notes Summarizer","EXL, Cognizant, Genpact, ICICI Lombard","Kaunse claims suspicious hain aur adjuster ka review time kaise bachaya jaye?","Auto Insurance Claims (Kaggle) + Medical Cost Personal Dataset (Kaggle)",[
+["Excel","Claims flags with Conditional Formatting, Data Validation, Pivot by claim type"],
+["Stats","Fraud vs non-fraud claim amount pe hypothesis test, confidence interval, regression (medical charges ~ age, BMI, smoker)"],
+["SQL","Claims / Policy / Customer tables, fraud rate by segment, RANK se top risky regions"],
+["Power BI","Claims Star Schema, DAX (loss ratio, fraud rate), RLS by branch, tooltip pages"],
+["Python","EDA, outliers, simple rule-based fraud score, data validation, SQL load"],
+["GenAI","Synthetic claim notes generate karo, LLM se summary + red flags + category (Pydantic JSON)"],
+["AI in BI","Q&A visual aur Key Influencers se fraud drivers"],
+["Pipelines","1,000 notes ka batch pipeline → SQL → Power BI, retry + cost tracking, human review sample"],
+["Git","README with data privacy note (PII masking) aur architecture diagram"]],"Built an insurance claims analytics and LLM-based claim summarization pipeline (Python, SQL, Power BI) with human-in-the-loop review."],
+["Operations · Genpact / WNS style","Customer Support Ops Analytics + Text-to-SQL","Genpact, WNS, Concentrix, Teleperformance","Tickets kyun escalate hote hain aur ops manager bina SQL jaane data kaise dekhe?","Customer Support Ticket Dataset (Kaggle) ya Bitext Customer Support dataset (Hugging Face)",[
+["Excel","Ticket MIS, SLA breach flags with IF / IFS, Pivot by category / priority, Slicers"],
+["Stats","Resolution time pe ANOVA across priority levels, CSAT vs response time correlation"],
+["SQL","SLA metrics, first response vs resolution with window functions, repeat contacts via CTEs"],
+["Power BI","Ops dashboard (SLA %, backlog, CSAT), drill-through to ticket detail, RLS by team lead, scheduled refresh"],
+["Python","Cleaning, text features, scheduled script jo SQL table refresh kare"],
+["GenAI","Topic classification + root-cause extraction with few-shot prompts (Pydantic JSON)"],
+["AI in BI","Decomposition Tree on escalations, Anomaly Detection on daily ticket volume"],
+["Pipelines","Text-to-SQL Streamlit app with read-only guardrails + self-correction loop, GitHub Actions scheduled run"],
+["Git","README, sample questions + answers, demo GIF"]],"Developed customer support analytics with a guarded Text-to-SQL assistant (Python, SQL, LLM API, Power BI) to track SLA and escalation drivers."],
+["E-commerce · Flipkart / Amazon style","E-commerce Growth, A/B Test & Review Intelligence","Flipkart, Amazon, Swiggy, Myntra","Revenue aur repeat customers kaise badhein aur reviews mein customers kya shikayat kar rahe hain?","Olist Brazilian E-Commerce + Amazon Fine Food Reviews (Kaggle)",[
+["Excel","Monthly sales MIS, XLOOKUP across tables, Pivot Charts, Goal Seek for discount target"],
+["Stats","Discount A/B test (simulated), sample size + MDE, cohort retention, RFM segmentation"],
+["SQL","Revenue, AOV, repeat rate, funnel, top sellers per category with window functions"],
+["Power BI","Sales + customer dashboard, YoY / YTD DAX, RFM segments, bookmarks storytelling"],
+["Python","EDA, RFM quantile segments, visuals, load to SQL"],
+["GenAI","Review sentiment + product-issue extraction, 50 manual labels se hallucination / accuracy check"],
+["AI in BI","Smart Narrative aur Key Influencers on repeat purchase"],
+["Pipelines","5,000 reviews pe embeddings + HDBSCAN clustering for complaint themes, async batch → SQL → Power BI"],
+["Git","Portfolio page entry, 2-minute walkthrough video, polished README"]],"Built an e-commerce analytics project covering A/B testing, RFM segmentation and LLM-based review theme analysis (Python, SQL, Power BI)."]
+];
+const cp=document.getElementById("caps");
+const D=["Business Problem Statement","Dataset Description","Data Cleaning Documentation","SQL Queries","Dashboard","Key Business Insights","Business Recommendations","Project README","Limitations and Assumptions"].map(t=>`<span class="chip">☐ ${t}</span>`).join("");
+C.forEach((c,i)=>{cp.insertAdjacentHTML("beforeend",`<div class="step cap" style="--c:var(--p4)"><div class="top"><h2>Project ${i+1}: ${c[1]}</h2><span class="wk">${c[0]}</span></div><div class="grp"><b>Target companies</b>${c[2]}</div><div class="grp"><b>Business question</b>${c[3]}</div><div class="grp"><b>Datasets</b>${c[4]}</div>${c[5].map(t=>`<div class="proj"><b>${t[0]}:</b> ${t[1]}</div>`).join("")}<div class="grp"><b>Deliverables checklist (har project mein)</b>${D}</div><div class="res"><b>Resume line:</b> ${c[6]}</div></div>`)});
+</script>
+</body>
+</html>
